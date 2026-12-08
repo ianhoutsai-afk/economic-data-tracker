@@ -1,6 +1,6 @@
 {
   "snapshotVersion": 1,
-  "generatedAt": "2026-12-06T10:35:05.722Z",
+  "generatedAt": "2026-12-08T19:31:02.674Z",
   "countries": [
     {
       "code": "US",
@@ -351,8 +351,8 @@
       "status": "real",
       "sourceStatus": "fresh",
       "providerKey": "taiwan_open_data",
-      "nextReleaseDate": "2026-12-08T08:00:00.000Z",
-      "lastSyncedAt": "2026-12-06T10:35:05.722Z"
+      "nextReleaseDate": "2027-01-08T08:00:00.000Z",
+      "lastSyncedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "id": "TW-gdp_nominal",
@@ -384,8 +384,8 @@
       "status": "real",
       "sourceStatus": "fresh",
       "providerKey": "taiwan_open_data",
-      "nextReleaseDate": "2026-12-08T08:00:00.000Z",
-      "lastSyncedAt": "2026-12-06T10:35:05.722Z"
+      "nextReleaseDate": "2027-01-08T08:00:00.000Z",
+      "lastSyncedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "id": "TW-policy_rate",
@@ -21320,7 +21320,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-02-01",
@@ -21332,7 +21332,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-03-01",
@@ -21344,7 +21344,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-04-01",
@@ -21356,7 +21356,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-05-01",
@@ -21368,7 +21368,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-06-01",
@@ -21380,7 +21380,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-07-01",
@@ -21392,7 +21392,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-08-01",
@@ -21404,7 +21404,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-09-01",
@@ -21416,7 +21416,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-10-01",
@@ -21428,7 +21428,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-11-01",
@@ -21440,7 +21440,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-12-01",
@@ -21452,7 +21452,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-01-01",
@@ -21464,7 +21464,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-02-01",
@@ -21476,7 +21476,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-03-01",
@@ -21488,7 +21488,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-04-01",
@@ -21500,7 +21500,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-05-01",
@@ -21512,7 +21512,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-06-01",
@@ -21524,7 +21524,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-07-01",
@@ -21536,7 +21536,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-08-01",
@@ -21548,7 +21548,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-09-01",
@@ -21560,7 +21560,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-10-01",
@@ -21572,7 +21572,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-11-01",
@@ -21584,7 +21584,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-12-01",
@@ -21596,7 +21596,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-01-01",
@@ -21608,7 +21608,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-02-01",
@@ -21620,7 +21620,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-03-01",
@@ -21632,7 +21632,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-04-01",
@@ -21644,7 +21644,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-05-01",
@@ -21656,7 +21656,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-06-01",
@@ -21668,7 +21668,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-07-01",
@@ -21680,7 +21680,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-08-01",
@@ -21692,7 +21692,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-09-01",
@@ -21704,7 +21704,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-10-01",
@@ -21716,7 +21716,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-11-01",
@@ -21728,7 +21728,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-12-01",
@@ -21740,7 +21740,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-01-01",
@@ -21752,7 +21752,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-02-01",
@@ -21764,7 +21764,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-03-01",
@@ -21776,7 +21776,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-04-01",
@@ -21788,7 +21788,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-05-01",
@@ -21800,7 +21800,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-06-01",
@@ -21812,7 +21812,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-07-01",
@@ -21824,7 +21824,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-08-01",
@@ -21836,7 +21836,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-09-01",
@@ -21848,7 +21848,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-10-01",
@@ -21860,7 +21860,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-11-01",
@@ -21872,7 +21872,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-12-01",
@@ -21884,7 +21884,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-01-01",
@@ -21896,7 +21896,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-02-01",
@@ -21908,7 +21908,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-03-01",
@@ -21920,7 +21920,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-04-01",
@@ -21932,7 +21932,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-05-01",
@@ -21944,7 +21944,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-06-01",
@@ -21956,7 +21956,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-07-01",
@@ -21968,7 +21968,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-08-01",
@@ -21980,7 +21980,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-09-01",
@@ -21992,7 +21992,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-10-01",
@@ -22004,7 +22004,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-11-01",
@@ -22016,7 +22016,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-12-01",
@@ -22028,7 +22028,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-01-01",
@@ -22040,7 +22040,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-02-01",
@@ -22052,7 +22052,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-03-01",
@@ -22064,7 +22064,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-04-01",
@@ -22076,7 +22076,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-05-01",
@@ -22088,7 +22088,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-06-01",
@@ -22100,7 +22100,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-07-01",
@@ -22112,7 +22112,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-08-01",
@@ -22124,7 +22124,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-09-01",
@@ -22136,7 +22136,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-10-01",
@@ -22148,7 +22148,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-11-01",
@@ -22160,7 +22160,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-12-01",
@@ -22172,7 +22172,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-01-01",
@@ -22184,7 +22184,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-02-01",
@@ -22196,7 +22196,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-03-01",
@@ -22208,7 +22208,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-04-01",
@@ -22220,7 +22220,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-05-01",
@@ -22232,7 +22232,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-06-01",
@@ -22244,7 +22244,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-07-01",
@@ -22256,7 +22256,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-08-01",
@@ -22268,7 +22268,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-09-01",
@@ -22280,7 +22280,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-10-01",
@@ -22292,7 +22292,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-11-01",
@@ -22304,7 +22304,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-12-01",
@@ -22316,7 +22316,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-01-01",
@@ -22328,7 +22328,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-02-01",
@@ -22340,7 +22340,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-03-01",
@@ -22352,7 +22352,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-04-01",
@@ -22364,7 +22364,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-05-01",
@@ -22376,7 +22376,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-06-01",
@@ -22388,7 +22388,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-07-01",
@@ -22400,7 +22400,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-08-01",
@@ -22412,7 +22412,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-09-01",
@@ -22424,7 +22424,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-10-01",
@@ -22436,7 +22436,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-11-01",
@@ -22448,7 +22448,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-12-01",
@@ -22460,7 +22460,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-01-01",
@@ -22472,7 +22472,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-02-01",
@@ -22484,7 +22484,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-03-01",
@@ -22496,7 +22496,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-04-01",
@@ -22508,7 +22508,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-05-01",
@@ -22520,7 +22520,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-06-01",
@@ -22532,7 +22532,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-07-01",
@@ -22544,7 +22544,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-08-01",
@@ -22556,7 +22556,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-09-01",
@@ -22568,7 +22568,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-10-01",
@@ -22580,7 +22580,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-11-01",
@@ -22592,7 +22592,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-12-01",
@@ -22604,7 +22604,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-01-01",
@@ -22616,7 +22616,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-02-01",
@@ -22628,7 +22628,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-03-01",
@@ -22640,7 +22640,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-04-01",
@@ -22652,7 +22652,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-05-01",
@@ -22664,7 +22664,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-06-01",
@@ -22676,7 +22676,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-07-01",
@@ -22688,7 +22688,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-08-01",
@@ -22700,7 +22700,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-09-01",
@@ -22712,7 +22712,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-10-01",
@@ -22724,7 +22724,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-11-01",
@@ -22736,7 +22736,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-12-01",
@@ -22748,7 +22748,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-01-01",
@@ -22760,7 +22760,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-02-01",
@@ -22772,7 +22772,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-03-01",
@@ -22784,7 +22784,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-04-01",
@@ -22796,7 +22796,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-05-01",
@@ -22808,7 +22808,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-06-01",
@@ -22820,7 +22820,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-07-01",
@@ -22832,7 +22832,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-08-01",
@@ -22844,31 +22844,43 @@
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-09-01",
       "period": "2026-09",
       "frequency": "monthly",
-      "value": 119.2,
-      "rawValue": 2.74,
-      "normalizedValue": 119.2,
+      "value": 120.8,
+      "rawValue": 2.76,
+      "normalizedValue": 120.8,
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-10-01",
       "period": "2026-10",
       "frequency": "monthly",
-      "value": 58.5034,
-      "rawValue": 2.33,
-      "normalizedValue": 58.5034,
+      "value": 59.8639,
+      "rawValue": 2.35,
+      "normalizedValue": 59.8639,
       "source": "Taiwan Government Open Data",
       "unit": "YoY %",
       "seriesId": "TW-cpi",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
+    },
+    {
+      "date": "2026-11-01",
+      "period": "2026-11",
+      "frequency": "monthly",
+      "value": 109.0909,
+      "rawValue": 2.53,
+      "normalizedValue": 109.0909,
+      "source": "Taiwan Government Open Data",
+      "unit": "YoY %",
+      "seriesId": "TW-cpi",
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-01-01",
@@ -22880,7 +22892,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-02-01",
@@ -22892,7 +22904,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-03-01",
@@ -22904,7 +22916,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-04-01",
@@ -22916,7 +22928,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-05-01",
@@ -22928,7 +22940,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-06-01",
@@ -22940,7 +22952,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-07-01",
@@ -22952,7 +22964,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-08-01",
@@ -22964,7 +22976,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-09-01",
@@ -22976,7 +22988,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-10-01",
@@ -22988,7 +23000,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-11-01",
@@ -23000,7 +23012,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-12-01",
@@ -23012,7 +23024,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-01-01",
@@ -23024,7 +23036,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-02-01",
@@ -23036,7 +23048,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-03-01",
@@ -23048,7 +23060,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-04-01",
@@ -23060,7 +23072,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-05-01",
@@ -23072,7 +23084,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-06-01",
@@ -23084,7 +23096,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-07-01",
@@ -23096,7 +23108,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-08-01",
@@ -23108,7 +23120,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-09-01",
@@ -23120,7 +23132,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-10-01",
@@ -23132,7 +23144,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-11-01",
@@ -23144,7 +23156,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2017-12-01",
@@ -23156,7 +23168,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-01-01",
@@ -23168,7 +23180,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-02-01",
@@ -23180,7 +23192,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-03-01",
@@ -23192,7 +23204,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-04-01",
@@ -23204,7 +23216,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-05-01",
@@ -23216,7 +23228,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-06-01",
@@ -23228,7 +23240,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-07-01",
@@ -23240,7 +23252,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-08-01",
@@ -23252,7 +23264,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-09-01",
@@ -23264,7 +23276,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-10-01",
@@ -23276,7 +23288,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-11-01",
@@ -23288,7 +23300,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2018-12-01",
@@ -23300,7 +23312,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-01-01",
@@ -23312,7 +23324,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-02-01",
@@ -23324,7 +23336,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-03-01",
@@ -23336,7 +23348,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-04-01",
@@ -23348,7 +23360,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-05-01",
@@ -23360,7 +23372,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-06-01",
@@ -23372,7 +23384,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-07-01",
@@ -23384,7 +23396,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-08-01",
@@ -23396,7 +23408,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-09-01",
@@ -23408,7 +23420,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-10-01",
@@ -23420,7 +23432,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-11-01",
@@ -23432,7 +23444,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2019-12-01",
@@ -23444,7 +23456,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-01-01",
@@ -23456,7 +23468,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-02-01",
@@ -23468,7 +23480,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-03-01",
@@ -23480,7 +23492,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-04-01",
@@ -23492,7 +23504,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-05-01",
@@ -23504,7 +23516,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-06-01",
@@ -23516,7 +23528,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-07-01",
@@ -23528,7 +23540,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-08-01",
@@ -23540,7 +23552,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-09-01",
@@ -23552,7 +23564,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-10-01",
@@ -23564,7 +23576,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-11-01",
@@ -23576,7 +23588,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2020-12-01",
@@ -23588,7 +23600,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-01-01",
@@ -23600,7 +23612,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-02-01",
@@ -23612,7 +23624,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-03-01",
@@ -23624,7 +23636,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-04-01",
@@ -23636,7 +23648,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-05-01",
@@ -23648,7 +23660,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-06-01",
@@ -23660,7 +23672,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-07-01",
@@ -23672,7 +23684,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-08-01",
@@ -23684,7 +23696,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-09-01",
@@ -23696,7 +23708,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-10-01",
@@ -23708,7 +23720,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-11-01",
@@ -23720,7 +23732,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2021-12-01",
@@ -23732,7 +23744,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-01-01",
@@ -23744,7 +23756,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-02-01",
@@ -23756,7 +23768,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-03-01",
@@ -23768,7 +23780,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-04-01",
@@ -23780,7 +23792,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-05-01",
@@ -23792,7 +23804,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-06-01",
@@ -23804,7 +23816,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-07-01",
@@ -23816,7 +23828,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-08-01",
@@ -23828,7 +23840,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-09-01",
@@ -23840,7 +23852,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-10-01",
@@ -23852,7 +23864,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-11-01",
@@ -23864,7 +23876,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2022-12-01",
@@ -23876,7 +23888,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-01-01",
@@ -23888,7 +23900,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-02-01",
@@ -23900,7 +23912,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-03-01",
@@ -23912,7 +23924,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-04-01",
@@ -23924,7 +23936,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-05-01",
@@ -23936,7 +23948,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-06-01",
@@ -23948,7 +23960,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-07-01",
@@ -23960,7 +23972,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-08-01",
@@ -23972,7 +23984,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-09-01",
@@ -23984,7 +23996,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-10-01",
@@ -23996,7 +24008,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-11-01",
@@ -24008,7 +24020,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2023-12-01",
@@ -24020,7 +24032,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-01-01",
@@ -24032,7 +24044,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-02-01",
@@ -24044,7 +24056,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-03-01",
@@ -24056,7 +24068,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-04-01",
@@ -24068,7 +24080,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-05-01",
@@ -24080,7 +24092,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-06-01",
@@ -24092,7 +24104,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-07-01",
@@ -24104,7 +24116,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-08-01",
@@ -24116,7 +24128,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-09-01",
@@ -24128,7 +24140,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-10-01",
@@ -24140,7 +24152,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-11-01",
@@ -24152,7 +24164,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2024-12-01",
@@ -24164,7 +24176,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-01-01",
@@ -24176,7 +24188,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-02-01",
@@ -24188,7 +24200,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-03-01",
@@ -24200,7 +24212,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-04-01",
@@ -24212,7 +24224,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-05-01",
@@ -24224,7 +24236,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-06-01",
@@ -24236,7 +24248,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-07-01",
@@ -24248,7 +24260,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-08-01",
@@ -24260,7 +24272,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-09-01",
@@ -24272,7 +24284,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-10-01",
@@ -24284,7 +24296,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-11-01",
@@ -24296,7 +24308,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2025-12-01",
@@ -24308,7 +24320,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-01-01",
@@ -24320,7 +24332,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-02-01",
@@ -24332,7 +24344,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-03-01",
@@ -24344,7 +24356,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-04-01",
@@ -24356,7 +24368,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-05-01",
@@ -24368,7 +24380,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-06-01",
@@ -24380,7 +24392,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-07-01",
@@ -24392,7 +24404,7 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-08-01",
@@ -24404,31 +24416,43 @@
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-09-01",
       "period": "2026-09",
       "frequency": "monthly",
-      "value": 119.2,
-      "rawValue": 2.74,
-      "normalizedValue": 119.2,
+      "value": 120.8,
+      "rawValue": 2.76,
+      "normalizedValue": 120.8,
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2026-10-01",
       "period": "2026-10",
       "frequency": "monthly",
-      "value": 58.5034,
-      "rawValue": 2.33,
-      "normalizedValue": 58.5034,
+      "value": 59.8639,
+      "rawValue": 2.35,
+      "normalizedValue": 59.8639,
       "source": "Taiwan Government Open Data",
       "unit": "%",
       "seriesId": "TW-inflation_rate",
-      "updatedAt": "2026-12-06T10:35:05.722Z"
+      "updatedAt": "2026-12-08T19:31:02.674Z"
+    },
+    {
+      "date": "2026-11-01",
+      "period": "2026-11",
+      "frequency": "monthly",
+      "value": 109.0909,
+      "rawValue": 2.53,
+      "normalizedValue": 109.0909,
+      "source": "Taiwan Government Open Data",
+      "unit": "%",
+      "seriesId": "TW-inflation_rate",
+      "updatedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "date": "2016-03-25",
@@ -49541,7 +49565,7 @@
       "eventType": "cpi_release",
       "date": "2026-09-01",
       "period": "2026-09",
-      "actual": 119.2,
+      "actual": 120.8,
       "source": "Taiwan Government Open Data",
       "sourceUrl": "https://data.gov.tw/"
     },
@@ -49552,7 +49576,18 @@
       "eventType": "cpi_release",
       "date": "2026-10-01",
       "period": "2026-10",
-      "actual": 58.5034,
+      "actual": 59.8639,
+      "source": "Taiwan Government Open Data",
+      "sourceUrl": "https://data.gov.tw/"
+    },
+    {
+      "seriesId": "TW-cpi",
+      "countryCode": "TW",
+      "indicatorKey": "cpi",
+      "eventType": "cpi_release",
+      "date": "2026-11-01",
+      "period": "2026-11",
+      "actual": 109.0909,
       "source": "Taiwan Government Open Data",
       "sourceUrl": "https://data.gov.tw/"
     },
@@ -50971,7 +51006,7 @@
       "eventType": "inflation_release",
       "date": "2026-09-01",
       "period": "2026-09",
-      "actual": 119.2,
+      "actual": 120.8,
       "source": "Taiwan Government Open Data",
       "sourceUrl": "https://data.gov.tw/"
     },
@@ -50982,7 +51017,18 @@
       "eventType": "inflation_release",
       "date": "2026-10-01",
       "period": "2026-10",
-      "actual": 58.5034,
+      "actual": 59.8639,
+      "source": "Taiwan Government Open Data",
+      "sourceUrl": "https://data.gov.tw/"
+    },
+    {
+      "seriesId": "TW-inflation_rate",
+      "countryCode": "TW",
+      "indicatorKey": "inflation_rate",
+      "eventType": "inflation_release",
+      "date": "2026-11-01",
+      "period": "2026-11",
+      "actual": 109.0909,
       "source": "Taiwan Government Open Data",
       "sourceUrl": "https://data.gov.tw/"
     },
@@ -54274,7 +54320,7 @@
       "requiresApiKey": true,
       "status": "fresh",
       "coverage": "US GDP, CPI fallback, Fed policy rate",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "bls",
@@ -54284,7 +54330,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "US CPI monthly",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "dbnomics",
@@ -54294,7 +54340,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Free OECD/IMF/NBS mirror for Korea GDP/CPI and China GDP/CPI",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "world_bank",
@@ -54322,7 +54368,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Taiwan CPI and central-bank policy-rate open data; GDP waits for a stable official quarterly level table",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "eurostat",
@@ -54332,7 +54378,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Euro area GDP and HICP for investor-focused European macro",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "ecb",
@@ -54342,7 +54388,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Euro area policy rate and monetary policy events",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "bis",
@@ -54352,7 +54398,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Cross-country policy-rate history fallback",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "estat",
@@ -54363,7 +54409,7 @@
       "registrationUrl": "https://www.e-stat.go.jp/api/api-dev/request",
       "status": "fresh",
       "coverage": "Japan official GDP/CPI after free appId registration",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     },
     {
       "key": "china_nbs_dbnomics",
@@ -54373,7 +54419,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "China nominal GDP and CPI from NBS mirror with optional NBS EasyQuery direct reads; IMF CPI fills missing periods",
-      "lastCheckedAt": "2026-12-06T10:35:05.722Z"
+      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
     }
   ],
   "dataQualityWarnings": [
@@ -57674,15 +57720,15 @@
       "retryCount": 0
     },
     "TW-cpi": {
-      "lastAttemptAt": "2026-12-06T10:35:05.722Z",
-      "lastSuccessAt": "2026-12-06T10:35:05.722Z",
-      "nextReleaseDate": "2026-12-08T08:00:00.000Z",
+      "lastAttemptAt": "2026-12-08T19:31:02.674Z",
+      "lastSuccessAt": "2026-12-08T19:31:02.674Z",
+      "nextReleaseDate": "2027-01-08T08:00:00.000Z",
       "retryCount": 0
     },
     "TW-inflation_rate": {
-      "lastAttemptAt": "2026-12-06T10:35:05.722Z",
-      "lastSuccessAt": "2026-12-06T10:35:05.722Z",
-      "nextReleaseDate": "2026-12-08T08:00:00.000Z",
+      "lastAttemptAt": "2026-12-08T19:31:02.674Z",
+      "lastSuccessAt": "2026-12-08T19:31:02.674Z",
+      "nextReleaseDate": "2027-01-08T08:00:00.000Z",
       "retryCount": 0
     },
     "TW-policy_rate": {
