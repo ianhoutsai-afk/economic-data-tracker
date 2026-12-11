@@ -1,6 +1,6 @@
 {
   "snapshotVersion": 1,
-  "generatedAt": "2026-12-08T19:31:02.674Z",
+  "generatedAt": "2026-12-11T00:09:46.820Z",
   "countries": [
     {
       "code": "US",
@@ -92,10 +92,10 @@
       "unit": "YoY %",
       "sourceUrl": "https://api.db.nomics.world/v22/datasets/NBS",
       "status": "real",
-      "sourceStatus": "fresh",
+      "sourceStatus": "stale",
       "providerKey": "china_nbs_dbnomics",
       "lastSyncedAt": "2026-12-06T10:35:05.722Z",
-      "nextReleaseDate": "2026-12-10T08:00:00.000Z"
+      "nextReleaseDate": "2026-12-12T00:09:46.820Z"
     },
     {
       "id": "CN-gdp_nominal",
@@ -128,10 +128,10 @@
       "unit": "%",
       "sourceUrl": "https://api.db.nomics.world/v22/datasets/NBS",
       "status": "real",
-      "sourceStatus": "fresh",
+      "sourceStatus": "stale",
       "providerKey": "china_nbs_dbnomics",
       "lastSyncedAt": "2026-12-06T10:35:05.722Z",
-      "nextReleaseDate": "2026-12-10T08:00:00.000Z"
+      "nextReleaseDate": "2026-12-12T00:09:46.820Z"
     },
     {
       "id": "CN-lpr",
@@ -54320,7 +54320,7 @@
       "requiresApiKey": true,
       "status": "fresh",
       "coverage": "US GDP, CPI fallback, Fed policy rate",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "bls",
@@ -54330,7 +54330,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "US CPI monthly",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "dbnomics",
@@ -54340,7 +54340,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Free OECD/IMF/NBS mirror for Korea GDP/CPI and China GDP/CPI",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "world_bank",
@@ -54368,7 +54368,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Taiwan CPI and central-bank policy-rate open data; GDP waits for a stable official quarterly level table",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "eurostat",
@@ -54378,7 +54378,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Euro area GDP and HICP for investor-focused European macro",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "ecb",
@@ -54388,7 +54388,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Euro area policy rate and monetary policy events",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "bis",
@@ -54398,7 +54398,7 @@
       "requiresApiKey": false,
       "status": "fresh",
       "coverage": "Cross-country policy-rate history fallback",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "estat",
@@ -54409,7 +54409,7 @@
       "registrationUrl": "https://www.e-stat.go.jp/api/api-dev/request",
       "status": "fresh",
       "coverage": "Japan official GDP/CPI after free appId registration",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z"
     },
     {
       "key": "china_nbs_dbnomics",
@@ -54417,9 +54417,10 @@
       "sourceUrl": "https://api.db.nomics.world/v22/datasets/NBS",
       "priority": 45,
       "requiresApiKey": false,
-      "status": "fresh",
+      "status": "stale",
       "coverage": "China nominal GDP and CPI from NBS mirror with optional NBS EasyQuery direct reads; IMF CPI fills missing periods",
-      "lastCheckedAt": "2026-12-08T19:31:02.674Z"
+      "lastCheckedAt": "2026-12-11T00:09:46.820Z",
+      "errorMessage": "Source has not published a new value yet"
     }
   ],
   "dataQualityWarnings": [
@@ -57702,16 +57703,18 @@
       "retryCount": 0
     },
     "CN-cpi": {
-      "lastAttemptAt": "2026-12-06T10:35:05.722Z",
+      "lastAttemptAt": "2026-12-11T00:09:46.820Z",
       "lastSuccessAt": "2026-12-06T10:35:05.722Z",
-      "nextReleaseDate": "2026-12-10T08:00:00.000Z",
-      "retryCount": 0
+      "nextReleaseDate": "2026-12-12T00:09:46.820Z",
+      "retryCount": 1,
+      "errorMessage": "Source has not published a new value yet"
     },
     "CN-inflation_rate": {
-      "lastAttemptAt": "2026-12-06T10:35:05.722Z",
+      "lastAttemptAt": "2026-12-11T00:09:46.820Z",
       "lastSuccessAt": "2026-12-06T10:35:05.722Z",
-      "nextReleaseDate": "2026-12-10T08:00:00.000Z",
-      "retryCount": 0
+      "nextReleaseDate": "2026-12-12T00:09:46.820Z",
+      "retryCount": 1,
+      "errorMessage": "Source has not published a new value yet"
     },
     "CN-lpr": {
       "lastAttemptAt": "2026-12-06T10:35:05.722Z",
